@@ -18,20 +18,18 @@ colorButton.addEventListener("click", function() {
 });
 
 
-// FORM VALIDATION WITH IF-ELSE AND LOOP
+// FORM VALIDATION
 const submitBtn = document.getElementById("submitBtn");
 
 submitBtn.addEventListener("click", function() {
     
     const name = document.getElementById("nameInput").value;
 
-    // If-Else control structure
     if (name === "") {
         alert("Please enter your name!");
     } else {
         alert("Hello, " + name + "!");
 
-        // Looping structure example
         for (let i = 0; i < 3; i++) {
             console.log("Welcome message logged " + (i + 1) + " times.");
         }
